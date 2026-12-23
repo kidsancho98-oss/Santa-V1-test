@@ -1,25 +1,41 @@
 <p align="center">
-  <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
-  <a><img src='https://i.imgur.com/LyHic3i.gif'/></a>
+  <img src="https://i.imgur.com/LyHic3i.gif" width="45%"/>
+  <img src="https://i.imgur.com/LyHic3i.gif" width="45%"/>
 </p>
 
-<h1 align="center">🎅 SANTA-V1 🎅</h1>
+<!-- ANIME BANNER IMAGE -->
+<p align="center">
+  <img src="watermarked_img_11788058825071019366.jpg" alt="SANTA-V1 Anime Banner" width="85%" style="border-radius: 15px;"/>
+</p>
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=35&duration=3000&pause=1000&color=FF2A2A&center=true&vCenter=true&width=500&lines=%F0%9F%8E%85+SANTA-V1+WHATSAPP+BOT+%F0%9F%8E%85;MADE+BY+KID+SANCHO;VERSION+%3A+TEST" alt="SANTA-V1 Glowing Title" />
+</h1>
 
 <p align="center">
-  <b>Santa-V1 WhatsApp Bot</b><br>
-  Made and owned by <b>Kid Sancho</b>
+  <a href="https://toxxic-site.vercel.app/">
+    <img src="https://img.shields.io/badge/WEBSITE-TOXXIC--SITE-00FF88?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Website"/>
+  </a>
+  <img src="https://img.shields.io/badge/BOT%20NAME-SANTA--V1-FF2A2A?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0D1117" alt="Bot Name"/>
+  <img src="https://img.shields.io/badge/OWNER-KID%20SANCHO-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Owner"/>
+  <img src="https://img.shields.io/badge/VERSION-TEST-FFD700?style=for-the-badge&logo=semanticrelease&logoColor=white&labelColor=0D1117" alt="Version"/>
 </p>
 
-## [WEBSITE](https..none
-### THANKS TO:
-
-- Myself Kid Sancho for making this bot
-- Kid Sancho for his support and some cases added
-- Kid Sancho for support
-- Kid Sancho for some cases
-- Kid Sancho for fixing some cases
+<p align="center">
+  <img src="https://i.imgur.com/LyHic3i.gif" width="100%"/>
+</p>
 
 ---
-**Bot Name:** Santa-V1  
-**Owner:** Kid Sancho  
-**Version:** Test
+
+### ✨ THANKS TO:
+
+* **Kid Sancho** — Creator, owner, and main developer of **SANTA-V1**
+* **Kid Sancho** — Core support, added cases, and bug fixes
+
+---
+
+<p align="center">
+  <b>Bot Name:</b> <code>Santa-V1</code> &nbsp;|&nbsp;
+  <b>Owner:</b> <code>Kid Sancho</code> &nbsp;|&nbsp;
+  <b>Version:</b> <code>Test</code>
+</p>
