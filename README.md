@@ -27,15 +27,25 @@
 
 ---
 
-### ✨ THANKS TO:
+### 📱 TERMUX DEPLOYMENT
 
-* **Kid Sancho** — Creator, owner, and main developer of **SANTA-V1 bot**
-* **Kid Sancho** — Core support, added cases, and bug fixes
+Copy and paste these commands into **Termux** one step at a time:
 
----
+```bash
+# 1. Update packages & install required dependencies
+pkg update && pkg upgrade -y
+pkg install -y git nodejs-lts ffmpeg imagemagick
 
-<p align="center">
-  <b>Bot Name:</b> <code>SANTA-V1 bot</code> &nbsp;|&nbsp;
-  <b>Owner:</b> <code>Kid Sancho</code> &nbsp;|&nbsp;
-  <b>Version:</b> <code>Test</code>
-</p>
+# 2. Clone the repository (replace <YOUR-REPO-URL> with your GitHub repo link)
+git clone <YOUR-REPO-URL> SANTA-V1
+cd SANTA-V1
+
+# 3. Install Node packages
+npm install
+
+# 4. Configure your session / environment (if your bot uses a .env or config file)
+cp .env.example .env 2>/dev/null || true
+nano .env
+
+# 5. Start SANTA-V1 bot (scan QR or enter pairing code when prompted)
+npm start
