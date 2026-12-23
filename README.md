@@ -16,6 +16,9 @@
   <a href="https://toxxic-site.vercel.app/">
     <img src="https://img.shields.io/badge/WEBSITE-TOXXIC--SITE-00FF88?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Website"/>
   </a>
+  <a href="https://github.com/Kidsancho98-oss/Santa-V1-test">
+    <img src="https://img.shields.io/badge/REPO-SANTA--V1%20bot-FFFFFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Repo"/>
+  </a>
   <img src="https://img.shields.io/badge/BOT%20NAME-SANTA--V1%20bot-FF2A2A?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0D1117" alt="Bot Name"/>
   <img src="https://img.shields.io/badge/OWNER-KID%20SANCHO-00E5FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Owner"/>
   <img src="https://img.shields.io/badge/VERSION-TEST-FFD700?style=for-the-badge&logo=semanticrelease&logoColor=white&labelColor=0D1117" alt="Version"/>
@@ -36,9 +39,9 @@ Copy and paste these commands into **Termux** one step at a time:
 pkg update && pkg upgrade -y
 pkg install -y git nodejs-lts ffmpeg imagemagick
 
-# 2. Clone the repository (replace <YOUR-REPO-URL> with your GitHub repo link)
-git clone <YOUR-REPO-URL> SANTA-V1
-cd SANTA-V1
+# 2. Clone the repository
+git clone [https://github.com/Kidsancho98-oss/Santa-V1-test.git](https://github.com/Kidsancho98-oss/Santa-V1-test.git)
+cd Santa-V1-test
 
 # 3. Install Node packages
 npm install
